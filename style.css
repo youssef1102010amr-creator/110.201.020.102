@@ -1,0 +1,340 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #170817, #381329, #170817);
+  color: white;
+  font-family: 'Cairo', sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.hearts-container,
+.sparkles-container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.welcome-screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: entrance 1.2s ease;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 25px;
+  background: rgba(255, 255, 255, .07);
+  border: 1px solid rgba(255, 130, 180, .5);
+  border-radius: 30px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 50px rgba(255, 50, 130, .2);
+  animation: cardFloat 4s infinite ease-in-out;
+}
+
+.main-heart {
+  font-size: 85px;
+  animation: heartbeat 1.5s infinite;
+  filter: drop-shadow(0 0 20px #ff4f99);
+}
+
+.welcome-card h1 {
+  color: #ff9fc4;
+  font-size: 32px;
+  margin-top: 15px;
+  text-shadow: 0 0 20px #ff4f99;
+}
+
+.subtitle {
+  color: #ffd0e2;
+  margin: 10px 0 25px;
+}
+
+.lock-icon {
+  font-size: 55px;
+  margin: 15px;
+  animation: lockMove 2s infinite;
+}
+
+.welcome-card h3 {
+  color: #ffb6d2;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 16px;
+  border-radius: 15px;
+  border: 1px solid #ff86b4;
+  outline: none;
+  background: #271222;
+  color: white;
+  text-align: center;
+  font-size: 17px;
+  font-family: 'Cairo';
+}
+
+input:focus {
+  box-shadow: 0 0 20px #ff4f99;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #d82c79, #ff8eb8);
+  color: white;
+  font-family: 'Cairo';
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px #e94d91;
+  transition: .4s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 35px #ff8eb8;
+}
+
+#error {
+  color: #ff9d9d;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.bottom-text {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #ffb1cf;
+}
+
+/* المحتوى */
+
+.main-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  padding: 50px 20px;
+  margin: auto;
+  animation: showContent 1.5s ease;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.welcome-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: #ff9fc4;
+  font-size: 25px;
+  text-shadow: 0 0 20px #ff4f99;
+}
+
+.welcome-title span {
+  animation: heartbeat 1s infinite;
+}
+
+.small-title {
+  margin-top: 10px;
+  color: #ffc4dc;
+}
+
+.letter-card {
+  margin: 40px auto;
+  padding: 35px 25px;
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid #ff82b1;
+  border-radius: 25px;
+  box-shadow: 0 0 35px rgba(255, 70, 140, .2);
+}
+
+.letter-heart {
+  font-size: 65px;
+  animation: heartbeat 1.3s infinite;
+}
+
+.letter-card h2 {
+  color: #ff9fc4;
+  margin: 15px;
+}
+
+.letter-text {
+  font-family: 'Amiri', serif;
+  font-size: 22px;
+  line-height: 2.3;
+  color: #ffe1ed;
+}
+
+.letter-text p {
+  margin-bottom: 15px;
+}
+
+.letter-text h3 {
+  color: #ff9fc4;
+  margin-top: 20px;
+}
+
+.signature {
+  color: #ff9fc4;
+  font-size: 20px;
+  margin-top: 25px;
+}
+
+.surprise {
+  margin-top: 30px;
+  padding: 30px 15px;
+  border: 1px solid #ff8eb8;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, .08);
+  animation: showContent 1s ease;
+}
+
+.surprise-heart {
+  font-size: 80px;
+  animation: heartbeat 1s infinite;
+}
+
+.surprise h2 {
+  color: #ff9fc4;
+  margin: 15px;
+}
+
+.surprise p {
+  color: #ffd2e2;
+}
+
+footer {
+  margin-top: 50px;
+  color: #ff9fc4;
+}
+
+/* القلوب */
+
+.heart {
+  position: absolute;
+  bottom: -50px;
+  animation: floatHeart linear forwards;
+  opacity: .8;
+}
+
+@keyframes floatHeart {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* اللمعات */
+
+.sparkle {
+  position: absolute;
+  animation: sparkleAnimation 2s linear forwards;
+}
+
+@keyframes sparkleAnimation {
+  0% {
+    transform: scale(0);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.5);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(0);
+    opacity: 0;
+  }
+}
+
+/* الحركات */
+
+@keyframes entrance {
+  from {
+    opacity: 0;
+    transform: scale(.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes showContent {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+@keyframes cardFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes lockMove {
+  0%, 100% {
+    transform: rotate(0);
+  }
+  25% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(10deg);
+  }
+}
+
+@media(max-width: 500px) {
+  .welcome-card {
+    padding: 30px 20px;
+  }
+
+  .welcome-card h1 {
+    font-size: 27px;
+  }
+
+  .welcome-title {
+    font-size: 19px;
+  }
+
+  .letter-text {
+    font-size: 19px;
+  }
+}
