@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f4efdf"/><stop offset="1" stop-color="#e7dfc8"/></linearGradient>
+    <linearGradient id="fruit" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffe385"/><stop offset=".35" stop-color="#f6ad37"/><stop offset=".72" stop-color="#e66e1d"/><stop offset="1" stop-color="#ad4018"/></linearGradient>
+    <radialGradient id="shine" cx=".28" cy=".2" r=".75"><stop stop-color="#fff5c3" stop-opacity=".9"/><stop offset=".55" stop-color="#fff0b0" stop-opacity=".15"/><stop offset="1" stop-color="#fff0b0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="leaf" x2=".9" y2="1"><stop stop-color="#728c4e"/><stop offset="1" stop-color="#254631"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="grain"><feTurbulence baseFrequency=".7" numOctaves="2" seed="12" type="fractalNoise"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .11 0"/></filter>
+    <clipPath id="m1"><path d="M398 178c-93 37-175 100-185 211-11 124 76 209 180 214 110 6 205-79 209-193 4-104-62-183-204-232Z"/></clipPath>
+    <clipPath id="m2"><path d="M596 279c-54 25-102 64-109 132-7 75 47 127 110 130 67 4 124-48 127-117 3-64-38-112-128-145Z"/></clipPath>
+  </defs>
+  <rect width="900" height="760" fill="url(#bg)"/>
+  <circle cx="714" cy="127" r="152" fill="#f3d996" opacity=".21"/>
+  <ellipse cx="451" cy="624" rx="283" ry="35" fill="#564b34" opacity=".18" filter="url(#blur)"/>
+  <path d="M410 191c-2-75 38-131 93-153" fill="none" stroke="#58432b" stroke-width="15" stroke-linecap="round"/>
+  <path d="M492 87c46-81 144-95 204-65-17 72-67 119-147 111-30-3-50-22-57-46Z" fill="url(#leaf)"/>
+  <path d="M510 111c49-26 104-50 167-64" fill="none" stroke="#b8c386" stroke-width="4" opacity=".7"/>
+  <path d="M398 178c-93 37-175 100-185 211-11 124 76 209 180 214 110 6 205-79 209-193 4-104-62-183-204-232Z" fill="url(#fruit)"/>
+  <g clip-path="url(#m1)"><ellipse cx="319" cy="334" rx="201" ry="290" fill="url(#shine)"/><path d="M507 224c81 114 83 263 23 341" fill="none" stroke="#fff4c4" stroke-width="15" opacity=".23"/><path d="M205 423c37 85 105 145 191 172" fill="none" stroke="#973916" stroke-width="22" opacity=".17"/><g fill="#fff3cf" opacity=".47"><circle cx="309" cy="296" r="4"/><circle cx="283" cy="330" r="3"/><circle cx="340" cy="257" r="3"/><circle cx="265" cy="380" r="3"/><circle cx="377" cy="293" r="2"/><circle cx="319" cy="405" r="3"/><circle cx="446" cy="345" r="3"/><circle cx="350" cy="475" r="2"/><circle cx="281" cy="460" r="2"/></g></g>
+  <path d="M586 290c-3-41 19-72 49-85" fill="none" stroke="#59452a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M628 236c33-46 90-52 126-35-10 42-40 69-86 64-18-2-31-13-40-29Z" fill="url(#leaf)"/>
+  <path d="M596 279c-54 25-102 64-109 132-7 75 47 127 110 130 67 4 124-48 127-117 3-64-38-112-128-145Z" fill="url(#fruit)"/>
+  <g clip-path="url(#m2)"><ellipse cx="551" cy="375" rx="110" ry="150" fill="url(#shine)"/><path d="M672 311c46 60 49 139 18 185" fill="none" stroke="#fff4c4" stroke-width="8" opacity=".23"/><g fill="#fff3cf" opacity=".43"><circle cx="566" cy="355" r="3"/><circle cx="541" cy="389" r="2"/><circle cx="610" cy="341" r="2"/><circle cx="590" cy="430" r="2"/></g></g>
+  <path d="M128 570c77-43 133-99 173-177" fill="none" stroke="#9e8d66" stroke-width="3" opacity=".4"/>
+  <path d="M116 581c-8-51 9-88 44-103 7 45-7 80-44 103Zm26 13c21-47 55-68 94-56-20 41-53 61-94 56Z" fill="url(#leaf)"/>
+  <path d="M749 565c-52-43-81-91-77-146 45 26 71 72 77 146Zm-19 12c-5-53 11-95 51-119 9 50-8 90-51 119Z" fill="url(#leaf)"/>
+  <rect width="900" height="760" filter="url(#grain)" opacity=".21"/>
+  <text x="54" y="70" fill="#44503c" font-family="Georgia,serif" font-size="17" letter-spacing="3">MANGO WORLD · EGYPT</text>
+</svg>

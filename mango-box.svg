@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f8f3e5"/><stop offset="1" stop-color="#e4d9bd"/></linearGradient>
+    <linearGradient id="fruit" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffe88d"/><stop offset=".34" stop-color="#f6ad37"/><stop offset=".72" stop-color="#e36b1c"/><stop offset="1" stop-color="#a73b17"/></linearGradient>
+    <radialGradient id="shine" cx=".28" cy=".2" r=".75"><stop stop-color="#fff5c3" stop-opacity=".85"/><stop offset=".65" stop-color="#fff0b0" stop-opacity=".08"/><stop offset="1" stop-color="#fff0b0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="leaf" x2=".9" y2="1"><stop stop-color="#84965c"/><stop offset="1" stop-color="#294833"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="17"/></filter>
+  </defs>
+  <rect width="900" height="760" fill="url(#wall)"/>
+  <circle cx="702" cy="134" r="137" fill="#efd694" opacity=".27"/>
+  <ellipse cx="451" cy="631" rx="283" ry="37" fill="#463e2e" opacity=".19" filter="url(#shadow)"/>
+  <path d="M183 405 718 390l-25 210-482 13Z" fill="#8b592d"/>
+  <path d="m199 423 499-13-19 159-463 17Z" fill="#a96e38"/>
+  <path d="m215 446 466-12-5 23-458 13Zm-3 49 462-13-2 21-457 13Zm-2 47 458-14-2 20-455 14Z" fill="#c18a4d" opacity=".78"/>
+  <path d="M294 232c-6-43 13-79 45-98" fill="none" stroke="#58432b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M331 159c32-53 93-64 132-45-11 47-46 78-96 71-18-3-30-13-36-26Z" fill="url(#leaf)"/>
+  <path d="M268 246c-68 30-125 76-132 160-8 92 56 154 133 158 81 4 151-58 154-142 3-77-46-135-155-176Z" fill="url(#fruit)"/>
+  <ellipse cx="232" cy="350" rx="104" ry="156" fill="url(#shine)"/>
+  <path d="M337 282c52 72 56 161 17 216" fill="none" stroke="#fff4c4" stroke-width="9" opacity=".24"/>
+  <path d="M446 263c-4-42 14-74 44-93" fill="none" stroke="#58432b" stroke-width="11" stroke-linecap="round"/>
+  <path d="M485 192c35-56 99-66 141-45-12 49-49 82-102 75-19-3-32-14-39-30Z" fill="url(#leaf)"/>
+  <path d="M430 278c-70 31-129 79-136 165-9 96 58 161 138 165 85 5 158-61 161-148 3-81-49-142-163-182Z" fill="url(#fruit)"/>
+  <ellipse cx="395" cy="387" rx="108" ry="164" fill="url(#shine)"/>
+  <path d="M503 312c54 76 57 169 17 226" fill="none" stroke="#fff4c4" stroke-width="10" opacity=".23"/>
+  <path d="M615 307c-3-36 13-63 39-78" fill="none" stroke="#58432b" stroke-width="9" stroke-linecap="round"/>
+  <path d="M648 242c29-47 83-55 119-38-10 42-41 69-85 63-17-2-28-12-34-25Z" fill="url(#leaf)"/>
+  <path d="M603 320c-58 26-107 65-113 137-7 80 48 132 115 136 70 4 130-50 133-122 2-67-40-117-135-151Z" fill="url(#fruit)"/>
+  <ellipse cx="574" cy="410" rx="89" ry="132" fill="url(#shine)"/>
+  <path d="M670 346c44 61 46 136 14 181" fill="none" stroke="#fff4c4" stroke-width="8" opacity=".2"/>
+  <path d="M154 323c35-50 75-80 126-88-12 51-49 83-126 88Zm493-102c37-49 81-73 129-73-15 47-54 76-129 73Z" fill="url(#leaf)" opacity=".8"/>
+  <text x="54" y="70" fill="#46503c" font-family="Georgia,serif" font-size="17" letter-spacing="3">MANGO WORLD · HARVEST BOX</text>
+</svg>

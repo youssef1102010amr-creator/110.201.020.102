@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f6e8bc"/><stop offset=".56" stop-color="#f2d896"/><stop offset="1" stop-color="#c5c58a"/></linearGradient>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#82905a"/><stop offset="1" stop-color="#384d36"/></linearGradient>
+    <linearGradient id="fruit" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffe88d"/><stop offset=".34" stop-color="#f6ad37"/><stop offset=".72" stop-color="#e36b1c"/><stop offset="1" stop-color="#a73b17"/></linearGradient>
+    <radialGradient id="shine" cx=".28" cy=".2" r=".75"><stop stop-color="#fff5c3" stop-opacity=".85"/><stop offset=".7" stop-color="#fff0b0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="leaf" x2=".9" y2="1"><stop stop-color="#84965c"/><stop offset="1" stop-color="#294833"/></linearGradient>
+  </defs>
+  <rect width="900" height="760" fill="url(#sky)"/>
+  <circle cx="693" cy="147" r="95" fill="#fff5c6" opacity=".58"/>
+  <path d="M0 413c124-52 239-28 359 5 139 39 284 47 541-5v347H0Z" fill="url(#ground)"/>
+  <path d="M0 476c189-53 340 30 500 24 147-6 244-58 400-42v302H0Z" fill="#526a43" opacity=".66"/>
+  <g opacity=".54" fill="url(#leaf)">
+    <path d="M84 417c-21-163 48-242 146-236 76 5 134 72 117 181-95-15-168 12-263 55Z"/>
+    <path d="M478 365c-18-177 52-257 152-251 80 5 138 80 117 191-98-17-172 13-269 60Z"/>
+    <path d="M672 444c-15-129 40-188 112-184 61 4 104 59 89 139-71-13-123 10-201 45Z"/>
+  </g>
+  <g fill="#4a3724"><path d="M194 319h24v177h-24z"/><path d="M575 273h25v211h-25z"/><path d="M755 374h21v125h-21z"/></g>
+  <g fill="url(#leaf)">
+    <path d="M105 323c28-81 85-120 147-102-20 72-67 108-147 102Z"/><path d="M210 233c41-74 103-99 159-69-32 68-86 94-159 69Z"/>
+    <path d="M467 286c27-82 85-122 151-104-20 75-68 112-151 104Z"/><path d="M574 201c44-72 105-96 161-64-33 66-88 91-161 64Z"/>
+    <path d="M672 405c21-61 65-91 113-78-15 56-52 83-113 78Z"/><path d="M755 347c33-54 78-72 119-48-25 49-66 68-119 48Z"/>
+  </g>
+  <g fill="url(#fruit)" stroke="#d57a27" stroke-width="2">
+    <path d="M151 322c-18 7-34 20-37 40-3 23 12 38 32 39 21 1 39-15 39-35 0-19-12-34-34-44Z"/>
+    <path d="M255 310c-17 8-31 20-33 38-2 21 12 35 30 36 20 1 36-14 37-33 1-18-12-32-34-41Z"/>
+    <path d="M542 272c-20 9-37 23-39 44-3 25 14 42 35 43 23 1 43-16 43-39 0-21-14-38-39-48Z"/>
+    <path d="M654 290c-16 7-30 18-32 35-2 19 11 32 28 33 18 1 33-13 34-30 1-17-11-29-30-38Z"/>
+    <path d="M727 398c-13 6-24 15-26 29-2 16 9 27 23 28 15 1 27-11 28-25 1-14-9-24-25-32Z"/>
+  </g>
+  <g fill="url(#shine)" opacity=".8"><ellipse cx="145" cy="348" rx="14" ry="25"/><ellipse cx="249" cy="335" rx="13" ry="22"/><ellipse cx="535" cy="301" rx="16" ry="29"/><ellipse cx="647" cy="311" rx="12" ry="21"/><ellipse cx="721" cy="414" rx="10" ry="18"/></g>
+  <path d="M81 648c113-53 219-55 322-12m130 43c121-57 229-57 337-7" fill="none" stroke="#b6bc83" stroke-width="5" opacity=".35"/>
+  <text x="54" y="70" fill="#46503c" font-family="Georgia,serif" font-size="17" letter-spacing="3">MANGO WORLD · EGYPTIAN GROWN</text>
+</svg>
